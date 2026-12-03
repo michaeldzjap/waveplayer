@@ -16,7 +16,7 @@ jobs:
     strategy:
       matrix:
         os: [ubuntu-latest]
-        node-version: [23.x, 24.x, 25.x]
+        node-version: [24.x, 25.x, 26.x]
 
     steps:
     - name: Check out repository code
@@ -47,11 +47,11 @@ jobs:
 
     - name: Upload coverage report to Codecov
       uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
-      if: ${{ matrix.os == 'ubuntu-latest' && matrix.node-version == '25.x' }}
+      if: ${{ matrix.os == 'ubuntu-latest' && matrix.node-version == '26.x' }}
 
     - name: SonarQube scan
       uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
       env:
         SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         SONAR_HOST_URL: https://sonarcloud.io
-      if: ${{ matrix.os == 'ubuntu-latest' && matrix.node-version == '25.x' }}
+      if: ${{ matrix.os == 'ubuntu-latest' && matrix.node-version == '26.x' }}
