@@ -30,9 +30,9 @@
 		"http-server": "^14.1.1"
 	},
 	"devDependencies": {
-		"ts-loader": "^9.4.1",
-		"typescript": "^6.0.3",
+		"ts-loader": "^10.0.1",
+		"typescript": "^7.1.2",
 		"webpack": "^5.75.0",
-		"webpack-cli": "^7.0.2"
+		"webpack-cli": "^8.0.0"
 	}
 }
