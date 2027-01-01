@@ -37,7 +37,7 @@ jobs:
       run: biome ci
 
     - name: Install
-      run: npm ci
+      run: npm ci --strict-allow-scripts
 
     - name: Build
       run: npm run prod
